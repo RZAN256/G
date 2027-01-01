@@ -1,0 +1,4 @@
+# Supabase configuration for the Mida Educational project
+
+[functions.pdf-download]
+verify_jwt = false
